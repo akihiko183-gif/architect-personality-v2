@@ -64,7 +64,7 @@ if st.button(
         )
 
         with st.spinner(
-            "建築情報を整理中..."
+            "建築情報を整理中...（少し時間がかかります）"
         ):
 
             research_text = research_building(
