@@ -11,7 +11,8 @@ def save_log(
 
     form_url = (
         "https://docs.google.com/forms/d/e/"
-        "xxxxxxxxxxxxxxxx/formResponse"
+        "1FAIpQLSeWK3IArnmQB0T2lEhpO3ggNucOOhR-hUk6Xyd-rJUnWypC8w"
+        "/formResponse"
     )
 
     data = {
